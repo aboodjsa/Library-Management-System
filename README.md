@@ -10,7 +10,7 @@ This project was created for a Low Level Design / Object-Oriented Design checkpo
 ## Subsystems
 
 ### 1. User Management
-Handles different types of users such as Students and Teachers.
+Handles varies types of users such as Students and Teachers.
 
 ### 2. Book Management
 Handles books, authors, and book availability.
